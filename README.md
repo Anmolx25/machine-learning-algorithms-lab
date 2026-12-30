@@ -117,8 +117,6 @@ machine-learning-algorithms-lab/
 └── .gitignore
 ```
 
-*Note: The structure above represents a suggested organization. Notebook dataset paths should be updated if files are moved into subdirectories.*
-
 ## Tech Stack
 
 | Technology | Purpose |
@@ -145,71 +143,12 @@ The repository includes datasets used for experimentation and model training.
 - Kolam Dataset — Sequence modeling and trajectory prediction experiments
 - The Verdict — Text processing and tokenizer experiments
 
-## Getting Started
-
-### 1. Clone the Repository
-
-```bash
-git clone https://github.com/YOUR_USERNAME/machine-learning-algorithms-lab.git
-```
-
-### 2. Navigate to the Project
-
-```bash
-cd machine-learning-algorithms-lab
-```
-
-### 3. Create a Virtual Environment
-
-```bash
-python -m venv .venv
-```
-
-Activate it on Windows:
-
-```bash
-.venv\Scripts\activate
-```
-
-Activate it on Linux or macOS:
-
-```bash
-source .venv/bin/activate
-```
-
-### 4. Install Dependencies
-
-```bash
-pip install numpy pandas scipy scikit-learn matplotlib jupyter notebook torch tiktoken sentencepiece
-```
-
-### 5. Launch Jupyter Notebook
-
-```bash
-jupyter notebook
-```
-
-Open the required notebook and execute the cells sequentially.
-
-## Learning Objectives
-
-- Understand the fundamentals of Machine Learning algorithms through practical implementation.
-- Explore different approaches to classification and regression.
-- Learn data preprocessing, feature engineering, and dimensionality reduction.
-- Experiment with Deep Learning architectures and sequence modeling.
-- Understand NLP preprocessing, tokenization, embeddings, and introductory LLM concepts.
-- Develop familiarity with model training, evaluation, and experimentation workflows.
-
-## Repository Status
-
-This repository is an ongoing collection of hands-on Machine Learning experiments and learning implementations.
-
-It is intended as a practical reference for algorithm exploration, experimentation, and continued learning in Machine Learning, Deep Learning, NLP, and LLM development.
-
 ## Author
 
 **Anmol Sharma**
 
-GitHub: [YOUR_GITHUB_USERNAME](https://github.com/YOUR_GITHUB_USERNAME)
+GitHub: [Anmolx25](https://github.com/Anmolx25)
 
-LinkedIn: [YOUR_LINKEDIN_PROFILE](YOUR_LINKEDIN_URL)
+LinkedIn: [Anmol Sharma](www.linkedin.com/in/anmol-sharma-86a42a307
+
+)
